@@ -36,7 +36,7 @@ def scrape_rhmz():
     table = soup.find('table')
 
     if not table:
-        print("Tabela nije pronađena na glavnoj RHMZ stranici.")
+        print("Tabela nije pronađena na glavnoj RHMZ stranici. BRE")
         return []
 
     header_map = {}
